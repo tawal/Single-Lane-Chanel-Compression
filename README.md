@@ -8,7 +8,7 @@ stream still produces **the same result**. Single C++11 source file, built on
 ## Clone
 
 ```sh
-gîte clone --recurse-submodules https://github.com/tawal/Single-Lane-Chanel-Comperssion.git
+git clone --recurse-submodules https://github.com/tawal/Single-Lane-Chanel-Comperssion.git
 ```
 
 ## Requirements
