@@ -15,10 +15,8 @@ stream still produces **the same result**. Single C++11 source file, built on
 From the directory that contains `lifelib/`:
 
 ```sh
-g++ -std=c++11 -O3 -march=native -Wall -Wextra SLC_Compress.cpp -o SLC_Compress
+make
 ```
-
-From elsewhere, add `-I/path/to/directory/containing/lifelib`.
 
 ## Usage
 
