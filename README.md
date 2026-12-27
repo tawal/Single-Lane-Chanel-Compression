@@ -10,12 +10,6 @@ stream still produces **the same result**. Single C++11 source file, built on
 ```sh
 git clone --recurse-submodules https://github.com/tawal/Single-Lane-Chanel-Comperssion.git
 ```
-
-## Requirements
-
-* g++ with C++11 support.
-* lifelib headers: a directory that contains a `lifelib/` folder (for example your `slmake` checkout).
-
 ## Build
 
 ```sh
