@@ -5,6 +5,12 @@ Compresses a **single-lane glider stream** (such as a slow-salvo construction pr
 stream still produces **the same result**. Single C++11 source file, built on
 [lifelib](https://gitlab.com/apgoucher/lifelib).
 
+## Clone
+
+```sh
+gîte clone --recurse-submodules https://github.com/tawal/Single-Lane-Chanel-Comperssion.git
+```
+
 ## Requirements
 
 * g++ with C++11 support.
