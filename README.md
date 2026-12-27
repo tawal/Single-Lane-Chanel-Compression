@@ -12,8 +12,6 @@ stream still produces **the same result**. Single C++11 source file, built on
 
 ## Build
 
-From the directory that contains `lifelib/`:
-
 ```sh
 make
 ```
