@@ -1,4 +1,4 @@
-CXX = clang++
+CXX = g++
 CXXFLAGS = -std=c++11 -Wall -Wextra -O3 -march=native
 
 all: SLC_Compress
